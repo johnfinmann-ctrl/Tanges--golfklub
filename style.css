@@ -10,3 +10,5 @@ header .brand{font-family:Georgia,serif;font-weight:400;font-size:clamp(15px,2.4
 #site-search{display:block;width:100%;max-width:40rem;padding:14px;border:1px solid #9ba597;border-radius:4px;font:inherit;background:#fff;color:#25382b;margin:12px 0}.source-note{font-size:.85rem;color:#52614f}header .btn{white-space:nowrap}
 
 .page details {border-bottom:1px solid #d9ddd3;padding:14px 0}.page summary {cursor:pointer;font-weight:600}.page article{margin:18px 0}
+
+#home-ticker:not(:empty){background:#71806b;color:white;text-align:center;padding:8px 16px}#home-ticker p{margin:0}#club-status p,#club-news p,#club-events p,#club-tasks p,#club-sponsors p{white-space:pre-line}

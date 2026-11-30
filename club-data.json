@@ -1,0 +1,77 @@
+{
+  "status": {
+    "label": "Vinterinformation",
+    "updated": "2026-11-30",
+    "text": "Vintergreens er tilgængelige. Sommergreens vurderes ved frost frem til kl. 11.\nBuggykørsel lukket fra 17. november.\nDriving range delvis lukket; saml selv bolde.\nIndspilsgreen lukket under renovering.\nPay & Play åben til sommergreens ifølge klubbens vintermeddelelse."
+  },
+  "notice": {
+    "enabled": true,
+    "title": "Velkommen, Morten Paulsen",
+    "text": "Fra februar 2027 er Morten Paulsen ny pro og golftræner i Tange Sø Golfklub.\nInformation om træning og booking følger.",
+    "until": "2027-02-28",
+    "target": "pro"
+  },
+  "ticker": "",
+  "news": [],
+  "events": [],
+  "tasks": [],
+  "sponsors": [],
+  "prices": [
+    {
+      "name": "Senior",
+      "price": "6.650 kr."
+    },
+    {
+      "name": "Ungsenior 26–34",
+      "price": "3.800 kr."
+    },
+    {
+      "name": "Ynglinge 18–25",
+      "price": "3.200 kr."
+    },
+    {
+      "name": "Junior",
+      "price": "1.300 kr."
+    },
+    {
+      "name": "Flex",
+      "price": "1.600 kr."
+    },
+    {
+      "name": "Langdistance",
+      "price": "2.700 kr."
+    },
+    {
+      "name": "Pay & Play medlemskab",
+      "price": "630 kr."
+    },
+    {
+      "name": "Senior hverdag, op til",
+      "price": "350 kr."
+    },
+    {
+      "name": "Senior weekend/helligdag, op til",
+      "price": "400 kr."
+    },
+    {
+      "name": "Junior hverdag",
+      "price": "175 kr."
+    },
+    {
+      "name": "Junior weekend/helligdag",
+      "price": "200 kr."
+    },
+    {
+      "name": "Buggy",
+      "price": "300 kr."
+    },
+    {
+      "name": "Trolley",
+      "price": "50 kr."
+    },
+    {
+      "name": "Driving range, kurv",
+      "price": "20 kr."
+    }
+  ]
+}
