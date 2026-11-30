@@ -12,3 +12,6 @@ header .brand{font-family:Georgia,serif;font-weight:400;font-size:clamp(15px,2.4
 .page details {border-bottom:1px solid #d9ddd3;padding:14px 0}.page summary {cursor:pointer;font-weight:600}.page article{margin:18px 0}
 
 #home-ticker:not(:empty){background:#71806b;color:white;text-align:center;padding:8px 16px}#home-ticker p{margin:0}#club-status p,#club-news p,#club-events p,#club-tasks p,#club-sponsors p{white-space:pre-line}
+
+/* V14 mobile readability */
+header .brand{min-width:0;flex:1}header .brand img{flex-shrink:0}header .btn{padding:10px 8px;letter-spacing:.03em}.page{overflow-wrap:anywhere}.page img{max-width:100%}.page table{max-width:100%}.drawer{padding-bottom:calc(25px + env(safe-area-inset-bottom))}.drawer a,.hero .quick a{min-height:44px}.status a{padding:3px 0}.page .back{padding:10px 0}.page input{min-width:0}#volform{padding:clamp(12px,4vw,25px)}@media(max-width:420px){header{gap:6px;padding:10px 12px}header .brand{gap:6px;font-size:14px}header img{width:42px;height:42px}header .btn{font-size:14px}.hero h1{font-size:clamp(32px,9vw,44px)}.drawer{padding-inline:20px}.page .row{gap:8px}.row strong{font-size:16px}}
