@@ -5,3 +5,14 @@ V8: Navigation med tilbagehistorik, søgning og 11 nye indholdssider. Sæsonoply
 V9: organisation, dokumentarkiv med resuméer, kalender og sponsoroversigt. Originaldokumenter og komplet bestyrelsesliste afventer klubben.
 
 V10: admin.html er en lokal redaktør. Rediger, gem kladde, se lokal forhåndsvisning, download club-data.json og erstat filen i GitHub. GitHub-adgang er publiceringskontrollen; ingen online login eller fælles datalager. Frivillige sender stadig interesse via mail. Ingen persondata i club-data.json. Prisredigering gælder den samlede prisoversigt; andre historiske prisomtaler skal kontrolleres separat. Nyheder, kalender og sponsorer tilføjes oven i eksisterende indhold. Banestatus er manuelt dateret, ikke live. Åbn via webserver/GitHub Pages, ikke file://.
+
+V11.0: 8 nye undersider og 9 gamle navigationslinks erstattet. Kilder: 
+https://tangegolf.dk/kvinder-golf/
+https://tangegolf.dk/golfens-dag/
+https://tangegolf.dk/golf-med-en-ven/
+https://tangegolf.dk/firma/
+https://tangegolf.dk/team-tange-soe/
+https://tangegolf.dk/regionsgolf/
+https://tangegolf.dk/venskabsgolf/
+https://tangegolf.dk/sekretariatet/
+Tilmelding via henvendelse, ikke automatisk registrering. 2027-programmer, som ikke er verificeret, er markeret.
