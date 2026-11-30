@@ -16,3 +16,5 @@ https://tangegolf.dk/regionsgolf/
 https://tangegolf.dk/venskabsgolf/
 https://tangegolf.dk/sekretariatet/
 Tilmelding via henvendelse, ikke automatisk registrering. 2027-programmer, som ikke er verificeret, er markeret.
+
+V12.0: ni nye undersider, herunder klubmestre 2024–26, uddrag af Hole in One 2025, Order of Merit 2026, TSGbolig, persondatapolitik (resumé) og sponsorinformation. Kilder fremgår af siderne. Originale arkivlinks bevares hvor fuldstændigt materiale mangler. RejerCup, scorekort, konverteringstal, komplette vedtægter og sponsorkatalog afventer originalmateriale. Ingen ændring af GolfBox eller administration. Statisk kontrol af interne links og JS; fysisk enhedstest afventer.
