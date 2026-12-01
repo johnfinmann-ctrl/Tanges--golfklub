@@ -26,3 +26,5 @@ V15: EN/DE/NL visitor pages. Prices inherited from V14, verify before publicatio
 V16: Fælles klubdata og vejr på internationale sider. Ved ændret dansk status skal webmaster opdatere og bekræfte hver oversættelse, ellers vises kontaktvejledning på det pågældende sprog. Ingen automatisk oversættelse. Upload club-data.json efter redigering.
 
 V17: Nyt klublogo beskåret fra brugerens leverede skærmbillede, lokale ikoner, dybere grøn farve, slogan og priser på hero, ens branding på fire sprog og webmaster. Original logo-masterfil og brugsrettigheder afventer. Demo noindex bevaret.
+
+V17.1: Sponsor og Frivillige på forsiden; priser i menuen. Nyhedsbjælke kun i åben menu med direkte kildelinks (ikke automatisk artikel-feed). Facebook fra klubben; Instagram er søgelink indtil officiel profil bekræftes. Farver er designmål, ikke målte pixelandele.
