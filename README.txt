@@ -28,3 +28,5 @@ V16: Fælles klubdata og vejr på internationale sider. Ved ændret dansk status
 V17: Nyt klublogo beskåret fra brugerens leverede skærmbillede, lokale ikoner, dybere grøn farve, slogan og priser på hero, ens branding på fire sprog og webmaster. Original logo-masterfil og brugsrettigheder afventer. Demo noindex bevaret.
 
 V17.1: Sponsor og Frivillige på forsiden; priser i menuen. Nyhedsbjælke kun i åben menu med direkte kildelinks (ikke automatisk artikel-feed). Facebook fra klubben; Instagram er søgelink indtil officiel profil bekræftes. Farver er designmål, ikke målte pixelandele.
+
+V17.2: blå identitet, kompakte sprogflag, golfnyheder i sidefod, sekretariat på forsiden. Portræt ikke inkluderet da billedfilen ikke kunne hentes.
