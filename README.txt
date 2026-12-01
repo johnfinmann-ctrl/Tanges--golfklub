@@ -31,6 +31,6 @@ V17.1: Sponsor og Frivillige på forsiden; priser i menuen. Nyhedsbjælke kun i 
 
 V17.2: blå identitet, kompakte sprogflag, golfnyheder i sidefod, sekretariat på forsiden. Portræt ikke inkluderet da billedfilen ikke kunne hentes.
 
-V17.8: Lokale SVG-sprogflag, guldlinjer og versionsmarkering. Upload alle filer, også images og sw.js.
+V18.0: Lokale SVG-sprogflag, guldlinjer og versionsmarkering. Upload alle filer, også images og sw.js.
 
-V17.8: Installationsgenvej lige under hero, før medlemskab og Performance Center Golf. Skjules i standalone. Genbruger installationsvejledningen. Diskret guldkant; Kystforeningens præcise farvekode kunne ikke verificeres.
+V18.0: Installationsgenvej lige under hero, før medlemskab og Performance Center Golf. Skjules i standalone. Genbruger installationsvejledningen. Diskret guldkant; Kystforeningens præcise farvekode kunne ikke verificeres.

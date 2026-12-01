@@ -1,0 +1,4 @@
+V18 – indholdsoverførsel 1. december 2026
+Layout, CSS, billeder og eksisterende funktioner er bevaret.
+Kilder: https://tangegolf.dk/proev-golf/bliv-proevemedlem/ ; https://tangegolf.dk/frivillige/ ; https://tangegolf.dk/turneringer-2/ ; https://tangegolf.dk/klubbens-historie/ ; https://tangegolf.dk/daekservietter/
+Mangler: originale scorekort, konverteringstabeller, bestyrelsesliste, motivgalleri, sponsorkatalog, RejerCup og komplette dokumenter. Historiske regler skal godkendes. Mail er en henvendelse, ikke registrering.
