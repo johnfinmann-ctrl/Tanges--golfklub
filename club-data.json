@@ -2,7 +2,30 @@
   "status": {
     "label": "Vinterinformation",
     "updated": "2026-11-30",
-    "text": "Vintergreens er tilgængelige. Sommergreens vurderes ved frost frem til kl. 11.\nBuggykørsel lukket fra 17. november.\nDriving range delvis lukket; saml selv bolde.\nIndspilsgreen lukket under renovering.\nPay & Play åben til sommergreens ifølge klubbens vintermeddelelse."
+    "text": "Vintergreens er tilgængelige. Sommergreens vurderes ved frost frem til kl. 11.\nBuggykørsel lukket fra 17. november.\nDriving range delvis lukket; saml selv bolde.\nIndspilsgreen lukket under renovering.\nPay & Play åben til sommergreens ifølge klubbens vintermeddelelse.",
+    "translations": {
+      "en": {
+        "label": "Winter information",
+        "text": "Winter greens are available. In frosty conditions, summer greens are assessed until 11 am.\nBuggy use closed from 17 November.\nDriving range partly closed; collect your own balls.\nChipping green closed for renovation.\nPay & Play open on summer greens according to the club’s winter notice.",
+        "sourceText": "Vintergreens er tilgængelige. Sommergreens vurderes ved frost frem til kl. 11.\nBuggykørsel lukket fra 17. november.\nDriving range delvis lukket; saml selv bolde.\nIndspilsgreen lukket under renovering.\nPay & Play åben til sommergreens ifølge klubbens vintermeddelelse.",
+        "sourceLabel": "Vinterinformation",
+        "sourceUpdated": "2026-11-30"
+      },
+      "de": {
+        "label": "Winterinformationen",
+        "text": "Wintergrüns sind verfügbar. Bei Frost werden die Sommergrüns bis 11 Uhr beurteilt.\nKeine Golfcarts seit dem 17. November.\nDriving Range teilweise geschlossen; Bälle selbst einsammeln.\nAnnäherungsgrün wegen Renovierung geschlossen.\nPay & Play laut Wintermitteilung des Clubs auf Sommergrüns geöffnet.",
+        "sourceText": "Vintergreens er tilgængelige. Sommergreens vurderes ved frost frem til kl. 11.\nBuggykørsel lukket fra 17. november.\nDriving range delvis lukket; saml selv bolde.\nIndspilsgreen lukket under renovering.\nPay & Play åben til sommergreens ifølge klubbens vintermeddelelse.",
+        "sourceLabel": "Vinterinformation",
+        "sourceUpdated": "2026-11-30"
+      },
+      "nl": {
+        "label": "Winterinformatie",
+        "text": "Wintergreens zijn beschikbaar. Bij vorst worden de zomergreens tot 11 uur beoordeeld.\nGeen buggy’s toegestaan sinds 17 november.\nDriving range gedeeltelijk gesloten; zelf ballen verzamelen.\nChippinggreen gesloten wegens renovatie.\nPay & Play volgens het winterbericht van de club open op zomergreens.",
+        "sourceText": "Vintergreens er tilgængelige. Sommergreens vurderes ved frost frem til kl. 11.\nBuggykørsel lukket fra 17. november.\nDriving range delvis lukket; saml selv bolde.\nIndspilsgreen lukket under renovering.\nPay & Play åben til sommergreens ifølge klubbens vintermeddelelse.",
+        "sourceLabel": "Vinterinformation",
+        "sourceUpdated": "2026-11-30"
+      }
+    }
   },
   "notice": {
     "enabled": true,
