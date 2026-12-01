@@ -30,3 +30,5 @@ V17: Nyt klublogo beskåret fra brugerens leverede skærmbillede, lokale ikoner,
 V17.1: Sponsor og Frivillige på forsiden; priser i menuen. Nyhedsbjælke kun i åben menu med direkte kildelinks (ikke automatisk artikel-feed). Facebook fra klubben; Instagram er søgelink indtil officiel profil bekræftes. Farver er designmål, ikke målte pixelandele.
 
 V17.2: blå identitet, kompakte sprogflag, golfnyheder i sidefod, sekretariat på forsiden. Portræt ikke inkluderet da billedfilen ikke kunne hentes.
+
+V17.3: Lokale SVG-sprogflag, guldlinjer og versionsmarkering. Upload alle filer, også images og sw.js.
