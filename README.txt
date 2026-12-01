@@ -24,3 +24,5 @@ V13: PWA-manifest, relativ GitHub Pages-scope, offline appskal, installationsvej
 V15: EN/DE/NL visitor pages. Prices inherited from V14, verify before publication. External photo and video availability not verified. Danish pages retained.
 
 V16: Fælles klubdata og vejr på internationale sider. Ved ændret dansk status skal webmaster opdatere og bekræfte hver oversættelse, ellers vises kontaktvejledning på det pågældende sprog. Ingen automatisk oversættelse. Upload club-data.json efter redigering.
+
+V17: Nyt klublogo beskåret fra brugerens leverede skærmbillede, lokale ikoner, dybere grøn farve, slogan og priser på hero, ens branding på fire sprog og webmaster. Original logo-masterfil og brugsrettigheder afventer. Demo noindex bevaret.
