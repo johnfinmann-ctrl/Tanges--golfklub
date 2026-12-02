@@ -1,0 +1,1 @@
+Nyhedssøgning og kalenderfilter. Eksterne nyheder: eksisterende direkte links bevaret; RSS ikke verificeret. Ingen livekontrol af eksterne links. Kalenderdatoer videreført fra V28. CSS uændret.
