@@ -1,0 +1,1 @@
+V21: Scorekort tee 43 og otte beregnede konverteringstabeller baseret på https://slope.no/da/baner/tange-so-golfklub/ (ikke officielt verificeret). Lokalregler bearbejdet fra https://tangegolf.dk/lokalregler/. Original TIKMA-grafik via ekstern URL; download blokeret. Hultegninger og øvrige længder mangler. CSS uændret. GolfBox er officiel reference.
