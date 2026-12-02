@@ -1,0 +1,1 @@
+V27: Lokal webmasterredaktør udvidet med datoer, links, dokumenter og lukning af frivilligopgaver. Kalenderarkiv og planlagte nyheder gælder poster i club-data.json. Historiske HTML-poster bevares. Ingen fælles database, login, mailafsendelse eller live tilmelding. Upload club-data.json via GitHub efter redigering. CSS uændret.
