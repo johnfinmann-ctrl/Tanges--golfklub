@@ -1,0 +1,10 @@
+'use strict';
+const $=id=>document.getElementById(id);let records=[];const keys=['task','name','email','phone'];
+function render(){const root=$('rows');root.replaceChildren();records.forEach((r,i)=>{const tr=document.createElement('tr');for(const k of keys){const td=document.createElement('td');td.textContent=r[k];tr.append(td)}const td=document.createElement('td'),b=document.createElement('button');b.textContent='Fjern';b.onclick=()=>{records.splice(i,1);render()};td.append(b);tr.append(td);root.append(tr)});$('count').textContent=records.length+' registrerede deltagere (lokalt)'}
+$('add').onsubmit=e=>{e.preventDefault();const r=Object.fromEntries(keys.map(k=>[k,$(k).value.trim()]));if(!r.name||!r.task)return;records.push(r);for(const k of keys.slice(1))$(k).value='';render()};
+function download(name,content,type){const u=URL.createObjectURL(new Blob([content],{type})),a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+function cell(s){if(/^[\s\u0000-\u001f]*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'}
+$('csv').onclick=()=>download('frivillige-privat.csv','\ufeff'+[['Opgave','Navn','E-mail','Telefon'],...records.map(r=>keys.map(k=>r[k]))].map(r=>r.map(cell).join(';')).join('\r\n'),'text/csv;charset=utf-8');
+$('save').onclick=()=>download('frivillige-privat.json',JSON.stringify(records,null,2),'application/json');
+$('import').onchange=async e=>{try{const f=e.target.files[0];if(!f)return;if(f.size>2000000)throw Error();const d=JSON.parse(await f.text());if(!Array.isArray(d)||!d.every(r=>r&&keys.every(k=>typeof r[k]==='string'&&r[k].length<=254)&&r.task.trim()&&r.name.trim()))throw Error();if(confirm('Erstat den nuværende liste?')){records=d.map(r=>Object.fromEntries(keys.map(k=>[k,r[k]])));render();$('message').textContent='Privat backup indlæst i denne fane.'}}catch{$('message').textContent='Ugyldig backup.'}finally{e.target.value=''}};
+$('clear').onclick=()=>{if(confirm('Slet alle deltagere i denne fane?')){records=[];render()}};render();

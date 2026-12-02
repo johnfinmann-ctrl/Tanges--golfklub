@@ -1,0 +1,2 @@
+V28.0 – lokale administrative funktioner
+Backup og gendannelse af offentlige klubdata; sponsorlogo via lokal billedfil eller HTTPS; separat manuelt arbejdsark til frivillige med CSV/JSON-eksport og import. Ingen fælles database, login eller automatiske nyhedsfeeds. Deltagerdata må ikke uploades til GitHub. Layout på offentlige sider bevaret. Browser- og mobiltest udestår.
