@@ -24,3 +24,17 @@ header{border-bottom:0!important;box-shadow:none!important}
 header .brand,header .header-action{border-bottom:0!important;text-decoration:none!important;box-shadow:none!important}
 header .brand:active,header .header-action:active,header .brand:focus:not(:focus-visible),header .header-action:focus:not(:focus-visible){outline:none!important;box-shadow:none!important;text-decoration:none!important}
 .pcg-visitor{border-top:1px solid #bba06a;margin-top:18px;padding-top:12px}.pcg-visitor a{font-weight:650;text-decoration:underline;text-underline-offset:4px}
+
+/* V29.1: more club identity, compact flags, responsive brand */
+:root{--club-green:#073d23;--club-green-mid:#086b35}
+header .brand{font-size:clamp(16px,2.4vw,25px);line-height:1.16;font-weight:750;gap:10px;overflow-wrap:normal}
+header .brand img{width:58px;height:58px;flex:0 0 58px}
+header .languages a img,.page .languages a img{width:20px!important;height:14px!important}
+header .languages a,.page .languages a{width:30px;min-height:28px}
+footer,.install-promo,.international-golf-menu{background:var(--club-green)}
+.home-features h2,.home-news h2,.office-home h2,.page h2{color:var(--club-green)}
+.home-features a,.page .arrow{color:var(--club-green-mid)}
+.home-features article{border-top-color:var(--club-green-mid)}
+.page .row:hover{background:#e8f0e9}
+@media(hover:hover){.install-promo:hover{background:#105334;color:#fff2cc}}
+@media(max-width:600px){header .brand{font-size:clamp(14px,4vw,19px);gap:7px;line-height:1.16}header .brand img{width:43px;height:43px;flex-basis:43px}header .languages a{width:28px;height:28px}header .languages a img,.page .languages a img{width:18px!important;height:12px!important}header .languages{gap:2px}}
