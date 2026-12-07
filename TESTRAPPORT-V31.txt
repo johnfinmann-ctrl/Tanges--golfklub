@@ -1,0 +1,1 @@
+V31: V30 baseline bevaret; CSS, klubdata og centrale frontend-scripts byte-identiske. Node syntax OK for alle JS-filer, Apps Script-kilde og onlineadmin-klient. Servervalidering accepterer V30 klubdata ved lokal Node-test. Google-login, adgangsroller, GitHub API, Pages-publicering og browsertest ikke udført live; kræver opsætning. Ingen credentials medleveret.
