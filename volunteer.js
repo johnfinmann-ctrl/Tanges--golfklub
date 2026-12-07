@@ -1,0 +1,2 @@
+'use strict';
+(()=>{const a=document.getElementById('online-volunteer-link'), n=document.getElementById('online-volunteer-status');if(!a||!n)return;try{const u=new URL(window.TANGE_VOLUNTEER_URL);if(u.origin!=='https://script.google.com'||!/^\/macros\/s\/[\w-]+\/exec$/.test(u.pathname)||u.search||u.hash)throw Error();a.href=u.href;a.hidden=false;n.textContent='Se aktuelle opgaver og ledige pladser, tilmeld dig eller afmeld dig online.';}catch{a.hidden=true;n.textContent='Online tilmelding er endnu ikke aktiveret. Du kan fortsat sende en interessehenvendelse nedenfor.';}})();
