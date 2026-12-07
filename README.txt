@@ -34,3 +34,5 @@ V17.2: blå identitet, kompakte sprogflag, golfnyheder i sidefod, sekretariat p�
 V18.0: Lokale SVG-sprogflag, guldlinjer og versionsmarkering. Upload alle filer, også images og sw.js.
 
 V18.0: Installationsgenvej lige under hero, før medlemskab og Performance Center Golf. Skjules i standalone. Genbruger installationsvejledningen. Diskret guldkant; Kystforeningens præcise farvekode kunne ikke verificeres.
+
+V30.0: Se TESTRAPPORT-V30.txt og LINKKONTROL-V30.txt. Upload alle filer i roden. Teknisk delbaseline – praktisk test afventer.

@@ -1,0 +1,8 @@
+V30.0 – teknisk delbaseline, 7. december 2026
+Grundlag: V29.1. CSS, klubdata og alle 116 danske sektioner bevaret.
+Ændringer: versionsnummer, prioriteret eksisterende hero-billede, service worker håndterer versionsparametre, noindex på administration og 404, sikkerhedskopi før gendannelse/nulstilling, mulighed for lokal gendannelse, privat deltagereksport før import, initialisering af direkte navigation og validering af vejrdata.
+Statisk kontrol: alle JavaScript-filer består node --check; 0 manglende lokale HTML-linkmål; 0 dublerede HTML-id'er; 134 unikke eksterne HTML-adresser registreret (ikke liveverificeret).
+Browsertest: Chromium blokerede navigation til lokal server (ERR_BLOCKED_BY_ADMINISTRATOR). Ingen bestået browser-, offline-, mobil- eller performancebenchmark.
+Åbent: fysisk iOS/Android, live GolfBox/eksterne links, originalmateriale og 2027-oplysninger, sikker onlineadministration, automatisk backup, fælles frivilligtilmelding, push.
+Backup: download klubdata før ændringer. Lokal gendannelse i admin er en ekstra sikkerhed, ikke en ekstern backup. Deltagerlister eksporteres privat og må aldrig uploades offentligt.
+Noindex er ikke adgangskontrol. Siden er offentlig demo.
