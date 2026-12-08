@@ -1,0 +1,6 @@
+V35.0 RC1 – 8. december 2026
+JavaScript: 11 filer kontrolleret med node --check.
+HTML: 7 filer; lokale href/src, fragmenter og dublerede id kontrolleret. #menu er et programstyret navigationsmål.
+CSS, klubdata og alle 117 danske sektioner er bevaret fra V34 (inkl. forsiden).
+Ingen ændring af funktionel JS bortset fra cacheversion. Ingen browser-, live-link- eller backendtest.
+Fund: Ingen fejl i de udførte statiske kontroller.
