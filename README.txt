@@ -40,3 +40,5 @@ V30.0: Se TESTRAPPORT-V30.txt og LINKKONTROL-V30.txt. Upload alle filer i roden.
 V31: Valgfri onlineadministration via privat Apps Script og GitHub API. Se online-admin/OPSAETNING.txt. Ikke aktiveret. Lokal admin bevaret.
 
 V32: Upload hjemmesidens ZIP (ikke installationspakken). Online frivilligtilmelding er deaktiveret som standard. Separat Tange-Soe-Golf-V32-Installation.zip indeholder både V31 onlineadministration og V32 frivilligtjeneste. Følg opsætningsvejledningerne. Ingen deltageroplysninger i offentligt repo.
+
+V33: Klubbeskeder under Nyheder; kalender-ICS med foreslået alarm; separat installationspakke med valgfrie private frivilligpåmindelser. Ingen push eller automatisk eksternt nyhedsfeed. Se TESTRAPPORT-V33.txt.
