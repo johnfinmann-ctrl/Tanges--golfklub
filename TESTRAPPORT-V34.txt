@@ -1,0 +1,3 @@
+V34 – 8. december 2026
+V33 som baseline. Indhold: 2026 udvalg, medlemsvilkår, simulator (historiske priser), direkte åbningsturnering. Kilder: tangegolf.dk/klubbens-udvalg/, /medlemskaber/, /golfsimulator-regler/, /aabningsturnering-2027/.
+Mangler: officielle scorekort og konverteringstabeller, sponsorlogoer, bestyrelsesliste, Morten booking og portræt, lokale PDF-filer. Ingen live- eller browsertest. CSS uændret.
