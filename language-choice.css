@@ -1,0 +1,9 @@
+#golf-language-choice{box-sizing:border-box;width:min(92vw,460px);max-height:90vh;overflow:auto;background:var(--gc-navy);color:white;border:1px solid var(--gc-gold);border-radius:16px;padding:36px 22px 24px;text-align:center;font-family:inherit;position:fixed;margin:auto;inset:0}
+#golf-language-choice::backdrop{background:rgba(0,0,0,.55)}
+#golf-language-choice h2{color:var(--gc-gold);font-size:clamp(21px,5vw,29px);line-height:1.2;margin:0 0 12px}
+#golf-language-choice p{color:white;margin:0 0 20px}
+.gc-language-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#golf-language-choice .gc-language-button{font:inherit;min-height:48px;display:flex;align-items:center;justify-content:center;gap:7px;background:transparent;color:var(--gc-gold);border:1px solid var(--gc-gold);border-radius:8px;cursor:pointer;padding:8px 4px;line-height:1.2}
+#golf-language-choice .gc-language-button img{width:24px;height:17px;object-fit:contain}
+#golf-language-choice .gc-suggested{background:var(--gc-gold);color:var(--gc-navy)}
+#golf-language-choice .gc-close{position:absolute;right:9px;top:5px;color:var(--gc-gold);background:none;border:0;font-size:26px;cursor:pointer;min-width:36px;min-height:36px}

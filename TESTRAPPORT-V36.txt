@@ -1,0 +1,5 @@
+V36.0 – 9. december 2026
+Baseline: V35.0 RC1, original ZIP uændret.
+Nyt: browserbaseret sprogforslag, lokalt husket valg, eksisterende flag, separat modul og aktiv klubprofil for header og sprogvælger. Dansk browser får ingen dialog. Direkte internationale sider bevares. Tidligere valg anvendes ved besøg på den danske forside. Manuel flagændring gemmes. Mortens automatiske dialog afventer lukning af sprogdialogen.
+Test: node --check på alle JS-filer; 7 automatiske tests af sprogvalg bestået. Ingen fysisk browser- eller iPhone-test gennemført. Klubprofilen styrer ikke endnu alt eksisterende indhold, kontaktdata, manifest eller design. Onlineadministration og eksterne links er ikke testet i denne version.
+Rollback: upload den uændrede V35-pakke, fjern de tre nye modulfiler; ved cacheproblemer afregistrer service worker og genindlæs. Undgå at slette klubdata.

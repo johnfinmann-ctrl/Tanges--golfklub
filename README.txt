@@ -44,3 +44,5 @@ V32: Upload hjemmesidens ZIP (ikke installationspakken). Online frivilligtilmeld
 V33: Klubbeskeder under Nyheder; kalender-ICS med foreslået alarm; separat installationspakke med valgfrie private frivilligpåmindelser. Ingen push eller automatisk eksternt nyhedsfeed. Se TESTRAPPORT-V33.txt.
 
 V35.0 RC1: Design og indhold bevaret. Se TESTRAPPORT-V35.txt. Separat udviklingspakke indeholder klubprofil, migreringsvejledning, overdragelse og rollback. V33-installationspakken er fortsat gældende; ingen onlineaktivering.
+
+V36.0: Sprogmodul og aktiv klubprofil (header/sprogvalg). Se TESTRAPPORT-V36.txt.
